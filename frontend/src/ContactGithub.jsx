@@ -163,7 +163,7 @@ export default function ContactGithub() {
   return (
     <div className="contact-github" data-open={open}>
       <div className="contact-qr-copy">
-        <h3>Find us on GitHub</h3>
+        <h3>Find us on GitHub!</h3>
         <p id="team-github-status" role="status">
           {open ? 'Scan the cloud’s QR to open our repository.' : 'Tap the little cloud to open a QR for our team’s code.'}
         </p>
